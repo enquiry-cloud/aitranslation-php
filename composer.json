@@ -1,0 +1,38 @@
+{
+    "name": "aitranslation/aitranslation-php",
+    "description": "Official PHP SDK for AI Translation Australia — translate text, detect languages, and more with 40+ languages.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "AI Translation Australia",
+            "email": "support@aitranslation.com.au",
+            "homepage": "https://aitranslation.com.au"
+        }
+    ],
+    "homepage": "https://aitranslation.com.au/services/api",
+    "support": {
+        "issues": "https://github.com/enquiry-cloud/aitranslation-php/issues",
+        "source": "https://github.com/enquiry-cloud/aitranslation-php"
+    },
+    "require": {
+        "php": ">=8.0",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "AITranslation\\": "src/"
+        }
+    },
+    "keywords": [
+        "translation",
+        "translate",
+        "ai",
+        "language-detection",
+        "dictionary",
+        "multilingual",
+        "localisation",
+        "australia"
+    ]
+}
